@@ -5,4 +5,4 @@ For the actual and more reliable information, please visit [this](https://www.w3
 
 ## Annotation
 
-An annotation
+An annotation is used to denote information about a resource or showing associations between resources.
