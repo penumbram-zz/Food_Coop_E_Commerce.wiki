@@ -1,6 +1,6 @@
-# Linked Data Wiki
+# Linked Data
 
-Welcome to the Linked Data wiki! 
+Welcome to the Linked Data page of SWE573 wiki! 
 
 For the actual and more reliable information, please visit [this](https://www.w3.org/standards/semanticweb/data) link.
 
