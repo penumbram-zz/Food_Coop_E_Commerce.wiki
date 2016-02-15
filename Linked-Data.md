@@ -4,7 +4,7 @@ Welcome to the Linked Data page of SWE573 wiki!
 
 For the actual and up-to-date information, please visit [this](https://www.w3.org/standards/semanticweb/data) link.
 
-## Linked Data
+## Linked Data and Principles
 
 Linked data is the notion of publishing structured data so that it can be interlinked and become more useful through [semantic queries](https://en.wikipedia.org/wiki/Semantic_query).
 
