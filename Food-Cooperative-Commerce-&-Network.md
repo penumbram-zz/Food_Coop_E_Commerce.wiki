@@ -4,7 +4,7 @@ Welcome to the wiki for the project Food Cooperative Commerce & Network!
 
 This page contains the introductory documentation for the project.
 
-**List of Requirements (Draft)**
+**List of Requirements (Initial batch)**
 
 1. The system should provide services for the commercing and networking activities for the members of the food cooperative, i.e. software-based commerce of the goods and software-based social networking for the members.
 2. The system should use a client-server architecture.
