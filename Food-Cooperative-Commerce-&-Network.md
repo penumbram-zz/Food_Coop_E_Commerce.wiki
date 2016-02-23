@@ -1,6 +1,11 @@
+
+***
 ### Food Cooperative Commerce & Network
 
-Welcome to the wiki for the project Food Cooperative Commerce & Network!
+**Welcome to the wiki for the project Food Cooperative Commerce & Network!**
+
+![Food Co-Op](http://beniciacommunitygardens.org/wp-content/uploads/2015/12/Food-Blog-photo-2-food-conference-logo.jpg)
+
 
 This page contains the introductory documentation for the project.
 
