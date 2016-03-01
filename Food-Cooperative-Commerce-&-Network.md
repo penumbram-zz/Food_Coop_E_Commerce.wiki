@@ -11,13 +11,13 @@ This page contains the introductory documentation for the project.
 
 **List of Requirements (Initial batch)**
 
-1. The system should provide services for the commercing and networking activities for the members of the food cooperative, i.e. software-based commerce of the goods and software-based social networking for the members.
+1. The system should provide services for the commercing and networking activities for the members of the food cooperative, i.e. software-based sales for the goods and software-based social networking for the members.
 2. The system should use a client-server architecture.
-3. The system should provide the following functions at the least: buy, sell, comment, user profile, catalogue
-4. The system must provide different interfaces for different types of functions e.g. selling interface should be different and according to the action as buying,commenting etc.
-5. The buying function should allow the user to select a number of items into his metaphorical "basket" and then proceed to check-out whenever desired. The check-out in this context is not an online payment, but the payment request that will be issued to the seller by the server-side.
-6. The selling function is supposed to receive a check-out list from a customer, and if the check is paid full by the customer, the seller then should mark the check as "paid".
-7. If a check is marked as paid, the stocks on the server-side should decrease according to the check.
-8. A buyer can comment on the goods he-she bought before, and the comments are displayed to the other potential buyers.
-9. A user, whether a buyer or seller, has a profile where others can see his/her public information as well as his/her commerce history and contribution to the cooperative.
-10. The system should provide a catalogue where a user can browse the goods to buy.
+3. The system has a back-end that serves 2 front-ends; 1 for the salesman and 1 for the community.
+4. The system should provide the following functions at the least: browse, sell, comment, user profile, catalogue
+5. The system must provide different interfaces for different types of functions e.g. selling interface should be different and according to the action as buying,commenting etc.
+6. The buying function should allow the seller to select a number of items into a metaphorical "basket" and then proceed to check-out whenever the customer desires. When the user pays for the goods, the system issues the payment to his/her inventory.
+7. The selling function is supposed to receive a check-out list from a customer, and if the check is paid full by the customer, the seller then should mark the check as "paid".
+8. If a check is marked as paid, the stocks on the server-side should decrease according to the check.
+9. A buyer can comment on the goods he-she bought before, and the comments are displayed to other potential customers. Comments are only shown to the members.
+10. A user (member, non-member customer or seller) has a profile where others can see his/her public information as well as his/her commerce history and contribution to the cooperative.
