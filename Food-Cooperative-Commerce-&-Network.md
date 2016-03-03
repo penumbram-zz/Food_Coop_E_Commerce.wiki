@@ -9,7 +9,7 @@
 
 This page contains the introductory documentation for the project.
 
-**List of Requirements**
+**General Structural Requirements**
 
 1. The system should provide services for the commercing and networking activities for the members of the food cooperative, i.e. software-based sales for the goods and software-based social networking for the members.
 2. The system should use a client-server architecture.
@@ -24,12 +24,46 @@ This page contains the introductory documentation for the project.
 
 ### Types of Users and Their Roles
 
-1. Administrators
+
+1. Non-Members
+   Non-Members can do the following:
+    1. Browse goods
+    2. Read comments
+    3. Be appointed to a membership or administration
+2. Members
+    1. Can do all the things non-members can (except being appointed to a membership which they already have)
+    2. Can create events
+    3. Have a discount when shopping
+    4. Can apply to volunteer for work
+    5. Can access their shopping history
+    6. Can access the announcements
+    7. Can rate and comment on items they purchased
+3. Administrators
 Administrators have the following abilities:
     1. add products and set their prices
     2. remove products from sale
-    3. add new members and change the title of the members
+    3. add new members and change the status of existing members (i.e. appoint them as seller or administrator)
     4. access the reports.
-2. Members
-    
-3. Non-Members
+
+### Functional Requirements
+1. Everyone should be able to browse the goods.
+2. The users shall be able to browse using categories
+3. Any product that is listed for sale has an information section, which contains:
+    1. Name
+    2. Description
+    3. Photo(s)
+    4. Sell unit
+    5. Unit price
+    6. Category
+    7. Producer
+3. The products which must be collected daily or in a short period of time after their arrival to the cooperative premises, can not be added to the shopping cart. They are shown in the "Periodics" category.
+4. Non-members can see the publicly available information, members and administrators need to log-in to their accounts to access their privileges.
+5. Administrators can create a special kind of event "Voluntary", which include delivery-stocking work, sales work and custom work. Members can apply to volunteer in such events. 
+6. In a regular session of sales, the customer should state if he's a member or not to:
+    1. Benefit from member discounts
+    2. Have the session processed to his history which is required for him/her to later comment/rate the products
+7. When a shopping cart is paid, the salesperson should finish the cart. The items on the cart and the log of the session is then linked with the member's account (if he/she is a member) and also is processed to daily report, stocks and sales.
+
+### Non-Functional Requirements
+1. The backed of the system must be developed using Oracle's Java related backend products, TomCat and the database should use MySQL.
+2. The front-end is thought to be 2 parts, one for the social networking of the users and the other is for sales. The appropriate devices for these are thought to be iPhone for the networking and iPad for the sales, though this is still open to debate.
