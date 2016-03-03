@@ -9,7 +9,7 @@
 
 This page contains the introductory documentation for the project.
 
-**List of Requirements (Initial batch)**
+**List of Requirements**
 
 1. The system should provide services for the commercing and networking activities for the members of the food cooperative, i.e. software-based sales for the goods and software-based social networking for the members.
 2. The system should use a client-server architecture.
@@ -21,3 +21,15 @@ This page contains the introductory documentation for the project.
 8. If a check is marked as paid, the stocks on the server-side should decrease according to the check.
 9. A buyer can comment on the goods he-she bought before, and the comments are displayed to other potential customers. Comments are only shown to the members.
 10. A user (member, non-member customer or seller) has a profile where others can see his/her public information as well as his/her commerce history and contribution to the cooperative.
+
+### Types of Users and Their Roles
+
+1. Administrators
+Administrators have the following abilities:
+    1. add products and set their prices
+    2. remove products from sale
+    3. add new members and change the title of the members
+    4. access the reports.
+2. Members
+    
+3. Non-Members
