@@ -25,3 +25,11 @@
 ### The check-out screen shows the details of the sale, for the salesperson to check one last time before accepting the money and issuing the sale to the system. When the basket is paid, the salesperson taps on the "paid" button to end the session and return to the beginning. If the customer does not pay, the session is cancelled and the app returns to the beginning anyway.
 
 ![](https://www.dropbox.com/s/i0t090i6zxyqwve/Screen%20Shot%202016-03-24%20at%2014.50.26.png?dl=1)
+
+
+
+## Community-App Mock-Ups
+
+### The initial screen of the app when opened is the login screen below. The user can login if he/she is a member, or can pass to the home screen using the "Visitor" button below.
+
+![](https://www.dropbox.com/s/10sif1tex0e1g6p/Screen%20Shot%202016-03-24%20at%2015.10.00.png?dl=1)
