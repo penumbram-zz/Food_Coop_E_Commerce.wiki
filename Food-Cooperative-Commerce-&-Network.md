@@ -9,6 +9,8 @@
 
 This page contains the introductory documentation for the project.
 
+[Mock - Ups](https://github.com/penumbram/SWE573/wiki/Mock---Ups)
+
 **General Structural Requirements**
 
 1. The system should provide services for the commercing and networking activities for the members of the food cooperative, i.e. software-based sales for the goods and software-based social networking for the members.
