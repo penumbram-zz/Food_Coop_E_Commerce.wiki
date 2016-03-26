@@ -34,6 +34,6 @@
 
 ![](https://www.dropbox.com/s/10sif1tex0e1g6p/Screen%20Shot%202016-03-24%20at%2015.10.00.png?dl=1)
 
-### After the user has logged in, or selected to continue as a visitor. There home view is presented, with 3 tabs available at first glance, one to browse the items, the other to browse the co-operative feed, and the last one to see openings for workforce.
+### After the user has logged in, or selected to continue as a visitor. The home view is presented, with 3 tabs available at first glance, one to browse the items, the other to browse the co-operative feed, and the last one to see openings for workforce.
 
 ![](https://www.dropbox.com/s/q4t28la3pruetvl/573_1.png?dl=1)
