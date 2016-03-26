@@ -33,3 +33,7 @@
 ### The initial screen of the app when opened is the login screen below. The user can login if he/she is a member, or can pass to the home screen using the "Visitor" button below.
 
 ![](https://www.dropbox.com/s/10sif1tex0e1g6p/Screen%20Shot%202016-03-24%20at%2015.10.00.png?dl=1)
+
+### After the user has logged in, or selected to continue as a visitor. There home view is presented, with 3 tabs available at first glance, one to browse the items, the other to browse the co-operative feed, and the last one to see openings for workforce.
+
+![](https://www.dropbox.com/s/q4t28la3pruetvl/573_1.png?dl=1)
