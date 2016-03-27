@@ -30,7 +30,6 @@ This page contains the introductory documentation for the project.
 
 
 1. Non-Members
-   Non-Members can do the following:
     1. Browse goods
     2. Read comments
     3. Be appointed to a membership or administration
@@ -43,7 +42,6 @@ This page contains the introductory documentation for the project.
     6. Can access the announcements
     7. Can rate and comment on items they purchased
 3. Administrators
-Administrators have the following abilities:
     1. add products and set their prices
     2. remove products from sale
     3. add new members and change the status of existing members (i.e. appoint them as seller or administrator)
