@@ -10,6 +10,8 @@
 This page contains the introductory documentation for the project.
 
 * [Mock - Ups](https://github.com/penumbram/SWE573/wiki/Mock---Ups)
+* [UML Diagrams](https://github.com/penumbram/SWE573/wiki/UML-Diagrams)
+* [Project Plan](https://github.com/penumbram/SWE573/wiki/Project-Plan)
 
 **General Structural Requirements**
 
