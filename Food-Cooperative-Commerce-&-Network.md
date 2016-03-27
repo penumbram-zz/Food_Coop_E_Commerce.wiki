@@ -9,7 +9,7 @@
 
 This page contains the introductory documentation for the project.
 
-[Mock - Ups](https://github.com/penumbram/SWE573/wiki/Mock---Ups)
+* [Mock - Ups](https://github.com/penumbram/SWE573/wiki/Mock---Ups)
 
 **General Structural Requirements**
 
