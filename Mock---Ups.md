@@ -37,3 +37,7 @@
 ### After the user has logged in, or selected to continue as a visitor. The home view is presented, with 3 tabs available at first glance, one to browse the items, the other to browse the co-operative feed, and the last one to see openings for workforce.
 
 ![](https://www.dropbox.com/s/q4t28la3pruetvl/573_1.png?dl=1)
+
+### There's a side bar menu that shows with a slide gesture which is different for members and non-members. Members can see and volunteer for openings and nonmembers can look for the membership requirements and possibly apply for a membership using the side menu.
+
+![](https://www.dropbox.com/s/64x5qsadyqhey1e/swe573_2.png?dl=1)
